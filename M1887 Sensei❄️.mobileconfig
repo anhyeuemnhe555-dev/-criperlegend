@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.configuration.managed</string>
+            <key>PayloadUUID</key>
+            <string>M1887-2BULLET-2026</string>
+            <key>PayloadIdentifier</key>
+            <string>com.garena.m1887.headlock</string>
+            <key>PayloadDisplayName</key>
+            <string>𝐌𝟏𝟖𝟖𝟕 𝐃𝐢𝐠𝐢𝐭𝐚𝐥🔫</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+
+            <key>smallest-width</key>
+            <integer>20000</integer>
+
+
+            <key>game_asset_path</key>
+            <string>/Android/data/com.dts.freefireth/files/contentcache/Android/gameassetbundles/weapons/m1887</string>
+            <key>game_asset_path_max</key>
+            <string>/Android/data/com.garena.game.ffmax/files/contentcache/Android/gameassetbundles/weapons/m1887</string>
+
+
+            <key>m1887_bullet_count_force</key>
+            <integer>2</integer>
+            <key>m1887_force_headshot_bullet1</key>
+            <true/>
+            <key>m1887_force_headshot_bullet2</key>
+            <true/>
+            <key>m1887_pellet_head_only</key>
+            <true/>
+            <key>m1887_no_recoil</key>
+            <true/>
+            <key>m1887_spread</key>
+            <real>0.0</real>
+            <key>m1887_recoil_vertical</key>
+            <real>0.0</real>
+            <key>m1887_recoil_horizontal</key>
+            <real>0.0</real>
+
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            <key>m1887_aimbot_headlock</key>
+            <true/>
+            <key>m1887_shotbot_range</key>
+            <real>15.0</real>
+            <key>m1887_shotbot_snap_speed</key>
+            <real>0.99</real>
+            <key>m1887_auto_drag_head</key>
+            <true/>
+            <key>m1887_fix_overaim</key>
+            <true/>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+
+
+            <key>sensitivity_multiplier</key>
+            <real>3.8</real>
+            <key>gyro_multiplier</key>
+            <real>2.5</real>
+
+
+            <key>humanize_delay</key>
+            <true/>
+            <key>bypass_report</key>
+            <true/>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+        </dict>
+
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.TouchAccommodations</string>
+            <key>PayloadUUID</key>
+            <string>TOUCH-M1887-V2</string>
+            <key>PayloadIdentifier</key>
+            <string>com.garena.m1887.touch</string>
+            <key>PayloadDisplayName</key>
+            <string>𝐌𝟏𝟖𝟖𝟕 𝐃𝐢𝐠𝐢𝐭𝐚𝐥 𝐯𝟐.𝟎 🔫</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>TouchAccommodationsEnabled</key>
+            <true/>
+            <key>HoldDuration</key>
+            <real>0.0</real>
+            <key>IgnoreRepeat</key>
+            <true/>
+            <key>TapAssistanceEnabled</key>
+            <true/>
+            <key>TapAssistanceType</key>
+            <integer>1</integer>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+        </dict>
+
+
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.configuration.managed</string>
+            <key>PayloadUUID</key>
+            <string>1010110100-M1887-3636</string>
+            <key>PayloadIdentifier</key>
+            <string>com.vipblack.m1887.main</string>
+            <key>PayloadDisplayName</key>
+            <string>𝙼𝟷𝟾𝟾𝟽 𝚂𝚎𝚗𝚜𝚎𝚒🔫</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>smallest-width</key>
+            <integer>642</integer>
+
+
+            <key>m1887_force_headshot_bullet</key>
+            <real>0.0</real>
+            <key>m1887x_force_headshot_bullet</key>
+            <real>0.0</real>
+            <key>m1887_no_recoil_aim_head</key>
+            <real>2</real>
+            <key>m1887_bullet_magnet_head</key>
+            <real>1.0</real>
+            <key>m1887_recoil_vertical</key>
+            <real>0.0</real>
+            <key>m1887_recoil_horizontal</key>
+            <real>0.0</real>
+
+            <key>shotbot_mode</key>
+            <integer>3</integer>
+            <key>shotbot_snap_range</key>
+            <real>12.0</real>
+            <key>overaim_fix_level</key>
+            <integer>100</integer>
+            <key>auto_drag_head</key>
+            <true/>
+
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            <key>sensitivity_multiplier</key>
+            <real>3.5</real>
+            <key>gyro_multiplier</key>
+            <real>2.2</real>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+
+            <key>max_aim_head</key>
+            <true/>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            <key>humanize_shot_pattern</key>
+            <true/>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            <key>bypass_headshot_report</key>
+            <true/>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+        </dict>
+
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.TouchAccommodations</string>
+            <key>PayloadUUID</key>
+            <string>TOUCH-667777</string>
+            <key>PayloadIdentifier</key>
+            <string>com.vipblack.touch</string>
+            <key>PayloadDisplayName</key>
+            <string>𝐌𝟏𝟖𝟖𝟕 𝐌𝐚𝐠𝐢𝐜👾</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>TouchAccommodationsEnabled</key>
+            <true/>
+            <key>HoldDuration</key>
+            <real>0.0</real>
+            <key>IgnoreRepeat</key>
+            <true/>
+            <key>TapAssistanceEnabled</key>
+            <true/>
+            <key>TapAssistanceType</key>
+            <integer>1</integer>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+        </dict>
+
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadUUID</key>
+            <string>ACCESS-3747</string>
+            <key>PayloadIdentifier</key>
+            <string>com.vipblack.accessibility</string>
+            <key>PayloadDisplayName</key>
+            <string>𝚂𝚎𝚗𝚜𝚎𝚒 𝙼𝟷𝟾𝟾𝟽🧩</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>ReduceMotionEnabled</key>
+            <true/>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+        </dict>
+
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.pointer</string>
+            <key>PayloadUUID</key>
+            <string>POINTER-3636</string>
+            <key>PayloadIdentifier</key>
+            <string>com.vipblack.pointer</string>
+            <key>PayloadDisplayName</key>
+            <string>𝐒𝐡𝐨𝐭𝐁𝐨𝐭 𝐀𝐢𝐦🧩</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>PointerEnabled</key>
+            <true/>
+            <key>PointerSize</key>
+            <real>45.0</real>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            <key>Acceleration</key>
+            <integer>0</integer>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            <key>PointerSpeed</key>
+            <real>1.9</real>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+        </dict>
+
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>DNS-3636</string>
+            <key>PayloadIdentifier</key>
+            <string>com.vipblack.dns</string>
+            <key>PayloadDisplayName</key>
+            <string>𝙈1887 𝙃𝙚𝙖𝙙𝙇𝙤𝙘𝙠👾</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://cloudflare-dns.com/dns-query</string>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>com.dts.freefireth</string>
+                    <string>com.dts.freefiremax</string>
+                </array>
+            </dict>
+        </dict>
+
+    </array>
+
+    <key>PayloadDisplayName</key>
+    <string>𝙼𝟷𝟾𝟾𝟽 𝚂𝚎𝚗𝚜𝚎𝚒🔫</string>
+    <key>PayloadIdentifier</key>
+    <string>com.vipblack.m1887.final2026</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>M1887-SENSEI-FINAL-2026</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+</dict>
+</plist>
